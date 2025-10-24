@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MusicLove | Nuestra Playlist</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #fff;
+      background: linear-gradient(135deg, #ff7eb9, #ff65a3, #7afcff);
+      background-size: 300% 300%;
+      animation: bgMove 10s ease infinite;
+      text-align: center;
+    }
+
+    @keyframes bgMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 20px;
+      border-bottom: 2px solid #fff;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 0 15px rgba(255,255,255,0.3);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    h1 {
+      font-size: 2.3em;
+      margin: 0;
+      text-shadow: 0 0 15px rgba(255,255,255,0.4);
+      animation: glow 3s ease-in-out infinite alternate;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #fff, 0 0 20px #ffb3d1; }
+      to { text-shadow: 0 0 20px #fff, 0 0 40px #ff1a75; }
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 12px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffe4f2;
+      text-shadow: 0 0 8px #fff;
+    }
+
+    section.gallery {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    section.gallery h2 {
+      font-size: 2em;
+      margin-bottom: 30px;
+      animation: pulse 2.5s infinite ease-in-out;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+    }
+
+    .song {
+      background: rgba(255, 255, 255, 0.15);
+      margin: 15px auto;
+      padding: 15px 20px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      backdrop-filter: blur(10px);
+      max-width: 600px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .song:hover {
+      transform: scale(1.03);
+      box-shadow: 0 0 20px rgba(255,255,255,0.4);
+    }
+
+    .song h3 {
+      margin-bottom: 10px;
+      font-size: 1.2em;
+      color: #fff;
+      text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+    }
+
+    audio {
+      width: 100%;
+      outline: none;
+      border-radius: 10px;
+    }
+
+    .video-link {
+      display: inline-block;
+      background: linear-gradient(135deg, #ff4081, #ff1a75);
+      color: #fff;
+      padding: 10px 25px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      margin-top: 10px;
+    }
+
+    .video-link:hover {
+      background: linear-gradient(135deg, #ff1a75, #ff4b91);
+      box-shadow: 0 0 15px #fff;
+      transform: scale(1.05);
+    }
+
+    footer {
+      margin-top: 40px;
+      padding: 20px;
+      background: rgba(255,255,255,0.1);
+      border-top: 2px solid #fff;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    /* 💖 Corazones flotantes */
+    .heart {
+      position: fixed;
+      bottom: -10px;
+      color: #fff;
+      animation: floatUp 7s linear infinite;
+      opacity: 0.8;
+      z-index: 0;
+    }
+
+    @keyframes floatUp {
+      from { transform: translateY(0) scale(1); opacity: 0.8; }
+      to { transform: translateY(-100vh) scale(1.5); opacity: 0; }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>🎵 Nuestra Playlist 🎵</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="gallery.html">Nuestra Playlist</a>
+      <a href="contact.html">Mensaje</a>
+    </nav>
+  </header>
+
+  <section class="gallery">
+    <h2>💞 Canciones que nos unen 💞</h2>
+
+    <!-- Lista de canciones locales -->
+    <div class="song"><h3>All of Me - John Legend</h3><audio controls><source src="music/allofme.mp3"></audio></div>
+    <div class="song"><h3>Aprender a Quererte - Morat</h3><audio controls><source src="music/aprenderaquererte.mp3"></audio></div>
+    <div class="song"><h3>A Thousand Years - Christina Perri</h3><audio controls><source src="music/athousandyears.mp3"></audio></div>
+    <div class="song"><h3>Besos en Guerra - Morat ft. Juanes</h3><audio controls><source src="music/besosenguerra.mp3"></audio></div>
+    <div class="song"><h3>Cha Cha Chá - Joséan Log</h3><audio controls><source src="music/chachacha.mp3"></audio></div>
+    <div class="song"><h3>Die for You - The Weeknd</h3><audio controls><source src="music/dieforyou.mp3"></audio></div>
+    <div class="song"><h3>Dynamite - BTS</h3><audio controls><source src="music/dynamite.mp3"></audio></div>
+    <div class="song"><h3>Euphoria - BTS (Jungkook)</h3><audio controls><source src="music/euphoria.mp3"></audio></div>
+    <div class="song"><h3>Everything - Michael Bublé</h3><audio controls><source src="music/everything.mp3"></audio></div>
+    <div class="song"><h3>I'm Yours - Jason Mraz</h3><audio controls><source src="music/imyours.mp3"></audio></div>
+    <div class="song"><h3>Just the Way You Are - Bruno Mars</h3><audio controls><source src="music/justthewayyouare.mp3"></audio></div>
+    <div class="song"><h3>Let Me Love You - Justin Bieber</h3><audio controls><source src="music/letmeloveyou.mp3"></audio></div>
+    <div class="song"><h3>Love Story - Taylor Swift</h3><audio controls><source src="music/lovestory.mp3"></audio></div>
+    <div class="song"><h3>Me Porto Bonito - Bad Bunny ft. Chencho Corleone</h3><audio controls><source src="music/meportobonito.mp3"></audio></div>
+    <div class="song"><h3>Perfect - Ed Sheeran</h3><audio controls><source src="music/perfect.mp3"></audio></div>
+    <div class="song"><h3>Somebody to Love - Queen</h3><audio controls><source src="music/somebodytolove.mp3"></audio></div>
+    <div class="song"><h3>Stay With Me - Sam Smith</h3><audio controls><source src="music/staywithme.mp3"></audio></div>
+    <div class="song"><h3>Thinking Out Loud - Ed Sheeran</h3><audio controls><source src="music/thinkingoutloud.mp3"></audio></div>
+    <div class="song"><h3>Tití Me Preguntó - Bad Bunny</h3><audio controls><source src="music/titimepregunto.mp3"></audio></div>
+    <div class="song"><h3>Until I Found You - Stephen Sanchez</h3><audio controls><source src="music/untilifoundyou.mp3"></audio></div>
+    <div class="song"><h3>Yellow - Coldplay</h3><audio controls><source src="music/yellow.mp3"></audio></div>
+
+    <!-- Videos de YouTube -->
+    <div class="song"><h3>Tacones Rojos - Sebastián Yatra</h3><a href="https://www.youtube.com/watch?v=y-5eJaiviTk" target="_blank" class="video-link">🎥 Ver en YouTube</a></div>
+    <div class="song"><h3>Dos Oruguitas - Sebastián Yatra</h3><a href="https://www.youtube.com/watch?v=vdp3i2y4_R8" target="_blank" class="video-link">🎥 Ver en YouTube</a></div>
+    <div class="song"><h3>La Bachata - Manuel Turizo</h3><a href="https://www.youtube.com/watch?v=D6Ju9CyOB-I" target="_blank" class="video-link">🎥 Ver en YouTube</a></div>
+    <div class="song"><h3>Cómo Te Atreves - Morat</h3><a href="https://www.youtube.com/watch?v=28fgsTXyydY" target="_blank" class="video-link">🎥 Ver en YouTube</a></div>
+  </section>
+
+  <footer>
+    <p>💓 Cada canción, un recuerdo nuestro 💓</p>
+  </footer>
+
+  <script>
+    // corazones flotantes 💕
+    function createHearts() {
+      setInterval(() => {
+        const heart = document.createElement("div");
+        heart.classList.add("heart");
+        heart.textContent = "💖";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.animationDuration = 3 + Math.random() * 4 + "s";
+        heart.style.fontSize = 18 + Math.random() * 20 + "px";
+        document.body.appendChild(heart);
+        setTimeout(() => heart.remove(), 7000);
+      }, 1000);
+    }
+    createHearts();
+  </script>
+</body>
+</html>
